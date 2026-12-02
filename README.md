@@ -40,7 +40,7 @@ It's important to separate efforts here from other efforts to use **Polar Coordi
     * Another [example](https://geodesy.noaa.gov/CORS/Articles/SolerHothemJSE.pdf) **pp. 89**.
     * A paradigmatic [example](https://www.opastpublishers.com/open-access-articles/the-physical-principles-of-nonshared-coordinate-system.pdf) **pp. 4**.
 1. Such research is fairly recent (mostly from the last 20 years or so it seems) and very cutting edge.
-1. The aim here is to attempt to define a Space without use or reference to any underlying **Cartesian** concepts from the get-go.
+1. The aim here is to attempt to define a **Space** without use or reference to any underlying **Cartesian** concepts from the get-go.
 
 ## Partial Dimensions and Cartesian Failure
 
@@ -66,3 +66,6 @@ It's important to separate efforts here from other efforts to use **Polar Coordi
 1. https://www.thoughtscript.io/blog/000000000157
 1. https://www.thoughtscript.io/blog/000000000135
 1. https://www.thoughtscript.io/blog/000000000075
+1. https://arxiv.org/pdf/2312.07555
+1. https://geodesy.noaa.gov/CORS/Articles/SolerHothemJSE.pdf
+1. https://www.opastpublishers.com/open-access-articles/the-physical-principles-of-nonshared-coordinate-system.pdf
