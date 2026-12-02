@@ -34,7 +34,7 @@
 
 ### Non-Cartesian Coordinate Systems
 
-It's important to separate efforts here from other efforts to use **Polar Coordinates** thare essentially superimposed onto **Cartesian Spaces** (to "equip a **Space** with additional mathematical **Structure**").
+It's important to separate efforts here from other efforts to use **Polar Coordinates** that're essentially superimposed onto **Cartesian Spaces** (e.g. - to "equip a **Space** with additional mathematical **Structure**" in mathematical parlance).
 1. **Cartesian Spaces** are defined by and built up from **Cartesian Set Multiplication** giving rise to familiar **Cartesian Coordinates** (represented as **N-Tuples**). Using a "superimposed" **Frame of Reference**, one can then represent various **Points**, **Locations**, **Regions**, **Volumes**, etc. through alternative means:
     * For example: a [fairly typical](https://arxiv.org/pdf/2312.07555) such definition (**pp. 3**).
     * Another [example](https://geodesy.noaa.gov/CORS/Articles/SolerHothemJSE.pdf) **pp. 89**.
