@@ -4,7 +4,7 @@
 
 > René Descartes has had a surprisingly circumscribing influence over humanity. 
 
-Perhaps inaccurately, I like to joke that Calculus was invented by Philosophers and used everwhere by Engineers. 
+Perhaps inaccurately, I like to joke that Calculus was invented by *Philosophers* and used everwhere by *Engineers*. 
 
 I've decided to take him head on here.
 
@@ -29,6 +29,8 @@ I've decided to take him head on here.
     * 
 1. **Partial Dimension**
     * 
+1. **Polar Coordinates**
+    * Occasionally,  oderived from **Frame of Reference** superimposed onto an underlying **Structure**.
 
 ## Holograms and Shadows
 
@@ -44,7 +46,7 @@ It's important to separate efforts here from other efforts to use **Polar Coordi
 1. **Cartesian Spaces** are defined by and built up from **Cartesian Set Multiplication** giving rise to familiar **Cartesian Coordinates** (represented as **N-Tuples**). Using a "superimposed" **Frame of Reference**, one can then represent various **Points**, **Locations**, **Regions**, **Volumes**, etc. through alternative means:
     * For example: a [fairly typical](https://arxiv.org/pdf/2312.07555) such definition (**pp. 3**).
     * Another [example](https://geodesy.noaa.gov/CORS/Articles/SolerHothemJSE.pdf) **pp. 89**.
-    * A paradigmatic [example](https://www.opastpublishers.com/open-access-articles/the-physical-principles-of-nonshared-coordinate-system.pdf) **pp. 4**.
+    * A paradigmatic [example](https://www.opastpublishers.com/open-access-articles/the-physical-principles-of-nonshared-coordinate-system.pdf) **pp. 4** which most interestingly reminds us that "structural contradictions of such as the non-conservation of energy and angular momentum in a gravitational field [are] irreconcilable with quantum theory and are unable to solve physics puzzles such as quasars, dark energy, and dark matter" (**pp. 2**) stremming from such underlying constructions.
 1. Such research is fairly recent (mostly from the last 20 years or so it seems) and very cutting edge.
 1. The aim here is to attempt to define a **Space** without use or reference to any underlying **Cartesian** concepts from the get-go.
 
