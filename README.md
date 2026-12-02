@@ -30,7 +30,8 @@ I've decided to take him head on here.
 1. **Partial Dimension**
     * 
 1. **Polar Coordinates**
-    * Occasionally,  oderived from **Frame of Reference** superimposed onto an underlying **Structure**.
+    * **Coordinates** calculated using the properties of **Points** on a **Sphere** and their underlying relationships.
+    * Occasionally, derived from a **Frame of Reference** superimposed onto an underlying **Structure**.
 
 ## Holograms and Shadows
 
@@ -61,6 +62,12 @@ It's important to separate efforts here from other efforts to use **Polar Coordi
 ## Spatial Frames and Relationalism
 
 ### Coordinates and Relative Orientation
+
+
+### Complex Inner Relations to Weak Algebras
+
+
+### Weak Algebras to Relative Position
 
 
 
