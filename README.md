@@ -2,7 +2,7 @@
 
 > From: https://www.thoughtscript.io/blog/000000000160
 
-René Descartes has had a surprisingly circumscribing influence over humanity. 
+> René Descartes has had a surprisingly circumscribing influence over humanity. 
 
 Perhaps inaccurately, I like to joke that Calculus was invented by Philosophers and used everwhere by Engineers. 
 
