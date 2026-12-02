@@ -2,6 +2,12 @@
 
 > From: https://www.thoughtscript.io/blog/000000000160
 
+René Descartes has had a surprisingly circumscribing influence over humanity. 
+
+Perhaps inaccurately, I like to joke that Calculus was invented by Philosophers and used everwhere by Engineers. 
+
+I've decided to take him head on here.
+
 ## Initial Definitions
 
 1. **Totality of Presence** - each **Point** or **Shape** *P* in a **Space** *S* with *N* **Dimensions** has exactly *N* **Scalar Coordinates**. 
