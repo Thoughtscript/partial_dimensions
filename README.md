@@ -61,10 +61,11 @@ It's important to separate efforts here from other efforts to use **Polar Coordi
 
 ## Spatial Frames and Relationalism
 
-### Coordinates and Relative Orientation
-
 
 ### Complex Inner Relations to Weak Algebras
+
+
+### Coordinates and Relative Orientation
 
 
 ### Weak Algebras to Relative Position
